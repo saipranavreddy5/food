@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E88D2A;
+  --color-on-accent: #1D1C16;
+  --color-success: #2D5A3D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCF0E2;
+  --color-on-success-container: #12301D;
+
+  --color-light-primary: #31032C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #4A1942;
+  --color-light-on-primary-container: #BF7FAF;
+  --color-light-secondary: #715669;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FCD8EF;
+  --color-light-on-secondary-container: #40293A;
+  --color-light-tertiary: #281200;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDCC0;
+  --color-light-on-tertiary-container: #4B2800;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FEF9F0;
+  --color-light-on-background: #1D1C16;
+  --color-light-surface: #FEF9F0;
+  --color-light-surface-dim: #DED9D1;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F8F3EA;
+  --color-light-surface-container: #F2EDE4;
+  --color-light-surface-container-high: #ECE8DF;
+  --color-light-surface-container-highest: #E7E2D9;
+  --color-light-on-surface: #1D1C16;
+  --color-light-surface-variant: #EFDEE7;
+  --color-light-on-surface-variant: #4F434B;
+  --color-light-outline: #81737B;
+  --color-light-outline-variant: #D3C2CB;
+  --color-light-inverse-surface: #32302B;
+  --color-light-inverse-on-surface: #F5F0E7;
+  --color-light-inverse-primary: #F6B1E3;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --spacing-page-margin: 32px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FEF9F0;
+    color: #1D1C16;
+    font-family: var(--font-body);
+  }
+
+  body {
+    margin: 0;
+    background-color: #FEF9F0;
+    color: #1D1C16;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: #31032C;
+  }
+}
+
+.text-display-lg {
+  font-size: 3rem;
+  line-height: 3.375rem;
+  letter-spacing: -0.03125rem;
+  font-weight: 700;
+}
+
+.text-display-lg-mobile {
+  font-size: 2rem;
+  line-height: 2.375rem;
+  letter-spacing: -0.015625rem;
+  font-weight: 700;
+}
+
+.text-headline-lg {
+  font-size: 2.25rem;
+  line-height: 2.625rem;
+  letter-spacing: -0.015625rem;
+  font-weight: 600;
+}
+
+.text-headline-lg-mobile {
+  font-size: 1.75rem;
+  line-height: 2.125rem;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.text-headline-md {
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.text-title-lg {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+
+.text-title-md {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+}
+
+.text-body-lg {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  letter-spacing: 0.00625rem;
+  font-weight: 600;
+}
+
+.text-label-md {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.0125rem;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-size: 0.75rem;
+  line-height: 0.875rem;
+  letter-spacing: 0.01875rem;
+  font-weight: 500;
+}
+
+.text-mono-md {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.text-mono-sm {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle toast slide-up animation */
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 180ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* Subtle screen fade transition */
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-screen-in {
+  animation: screen-in 200ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}

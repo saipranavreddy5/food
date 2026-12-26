@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Salt — Coastal Market & Meal Storefront",
+  "description": "Coastal market grocery storefront featuring one-click meal kits, fresh local produce, detailed nutrition facts, and cold-chain delivery slot checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
